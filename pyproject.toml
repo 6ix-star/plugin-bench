@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "plugin-bench"
+version = "1.0.0"
+description = "Measure what a VST3 plugin actually does: latency, response, distortion, dynamics, dead controls, sample-rate behaviour."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Timur Maisuradze" }]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "matplotlib>=3.7"]
+keywords = ["vst3", "audio", "dsp", "plugin", "measurement", "thd", "testing"]
+
+[project.urls]
+Homepage = "https://github.com/6ix-star/plugin-bench"
+Author = "https://sixstaraudio.com"
+
+[project.scripts]
+plugin-bench = "plugin_bench.__main__:main"
+
+[tool.setuptools]
+packages = ["plugin_bench"]
